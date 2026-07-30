@@ -3,7 +3,7 @@
  "batches": [
   "g6-1-3-desert"
  ],
- "generated_at": "2026-07-30T14:53:33+00:00",
+ "generated_at": "2026-07-30T15:07:01+00:00",
  "style_anchors": [
   "B1_pixel_keyvisual.png",
   "B2_pixel_lineup.png"
@@ -412,18 +412,6 @@
    "qa": "pass"
   },
   {
-   "id": "deco_bones",
-   "group": "deco_bones",
-   "file": "deco_bones.png",
-   "kind": "single",
-   "native": 40,
-   "frames": 1,
-   "frame_w": 44,
-   "frame_h": 29,
-   "attempts": 3,
-   "qa": "fail:outline"
-  },
-  {
    "id": "hero_hurt",
    "group": "hero_hurt",
    "file": "hero_hurt.png",
@@ -469,6 +457,18 @@
    "frame_h": 47,
    "baseline_y": 45,
    "attempts": 2,
+   "qa": "pass"
+  },
+  {
+   "id": "deco_bones",
+   "group": "deco_bones",
+   "file": "deco_bones.png",
+   "kind": "single",
+   "native": 40,
+   "frames": 1,
+   "frame_w": 44,
+   "frame_h": 29,
+   "attempts": 1,
    "qa": "pass"
   }
  ]
